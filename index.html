@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<title>Meu portfólio</title>
+<meta name="claude:search" content="Portfólio pessoal em estilo janela retrô, em tons de cinza, inspirado em perfis antigos da web. Tem páginas de início, projetos, sobre e contato, com um CD giratório.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ece6f7;--grid:#d3c6ec;--frame:#c5b4e3;--panel:#f4f0fb;--side:#dbd0f0;--ink:#453a5c;--line:#8572ab;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1e1a29;--grid:#312a43;--frame:#41375a;--panel:#282236;--side:#372f4c;--ink:#e2daf5;--line:#9d8ac6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1e1a29;--grid:#312a43;--frame:#41375a;--panel:#282236;--side:#372f4c;--ink:#e2daf5;--line:#9d8ac6;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{font:500 14px/1.45 Quicksand,"Trebuchet MS",sans-serif;color:var(--ink);background:var(--bg) linear-gradient(var(--grid) 2px,transparent 2px) 0 0/10px 10px;min-height:100vh;display:grid;place-items:center;padding:16px}
+.win{width:100%;max-width:720px;padding:14px;border:3px solid var(--line);background:var(--frame) repeating-linear-gradient(45deg,transparent 0 9px,#8883 9px 11px)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,var(--grid) 2px,transparent 2px) 0 0/10px 10px}
+.box{background:var(--panel);border:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:4px 8px;border-bottom:1px solid var(--line)}
+a{color:inherit}
+nav a{margin-left:4px;padding:0 4px}
+nav a[aria-current]{background:var(--side);font-weight:700}
+.cols{display:grid;grid-template-columns:170px 1fr 160px}
+.cols>*{padding:10px;min-width:0}
+.cols>aside+div,.links{background:url(doodles.svg)}
+aside{background:var(--side);text-align:center}
+.cd{width:150px;aspect-ratio:1;border-radius:50%;margin:auto;background:url(cd.webp) center/cover;animation:r 9s linear infinite;animation-play-state:paused}
+.on .cd{animation-play-state:running}
+@keyframes r{to{rotate:360deg}}
+dl{display:grid;grid-template-columns:auto 1fr;text-align:left;margin-top:8px}
+dt,dd{border-bottom:1px solid var(--line);padding:3px 4px}
+h1{font:italic 700 26px/1.2 Quicksand,sans-serif;margin-bottom:8px}
+.txt{border:1px solid var(--line);padding:8px;margin-bottom:8px}
+.txt b{display:block}
+.links a,.links p{display:block;padding:4px 0;border-bottom:1px solid var(--line)}
+.btn{font:700 14px Quicksand,sans-serif;color:inherit;background:var(--side);border:1px solid var(--line);border-radius:8px;padding:7px 14px;cursor:pointer;text-decoration:none;display:inline-block}
+section{display:none}section.show{display:block}
+.player{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:4px 8px}
+.player #song{flex-basis:100%;font-weight:700}
+.player progress{flex:1;min-width:60px;height:6px;accent-color:var(--line)}
+@media(max-width:620px){.cols{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.cd{animation:none}}
+</style>
+</head>
+<body>
+<main class="win" id="win">
+<div class="box">
+ <div class="bar"><span>⌂ ✉ ☎</span><span>Hora: <span id="hora">--:--</span></span></div>
+ <div class="bar"><span>Navegação</span><nav><a href="#inicio">Início</a>|<a href="#sobre">Sobre</a>|<a href="#contato">Contato</a></nav></div>
+ <div class="cols">
+  <aside>
+   <div class="cd" aria-hidden="true"></div>
+   <p>Perfil de Valentiny</p>
+   <dl><dt>Online</dt><dd>Agora</dd><dt>Status</dt><dd>Aberta a projetos</dd><dt>Humor</dt><dd>Criativo</dd></dl>
+  </aside>
+  <div>
+   <section id="inicio"><h1>OLÁ!</h1><div class="txt">Eu sou <u>Valentiny</u>, estudante de som e imagem na esad ;)</div><a class="btn" href="#projetos">Ver projetos</a></section>
+   <section id="projetos"><h1>PROJETOS !</h1><div class="txt"><b>Exercício A</b><a href="https://youtu.be/phiiFN7yA_Q" target="_blank" rel="noopener">Ver o vídeo no YouTube</a></div><div class="txt"><b>Exercício B</b><a href="https://myipleiria-my.sharepoint.com/:f:/r/personal/2026205201_ulo_pt/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F2026205201%5Fulo%5Fpt%2FDocuments%2Fvalentiny%20mattos%2Fexercicio%20b&amp;share=cgqEzSEM%2DrewT6nG3sz0cl70EgUBMg4MWhSyXERUQJrx9Ps6ig" target="_blank" rel="noopener">Abrir a pasta do exercício</a></div><div class="txt"><b>Exercício C</b><a href="https://myipleiria-my.sharepoint.com/:f:/r/personal/2026205201_ulo_pt/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F2026205201%5Fulo%5Fpt%2FDocuments%2Fvalentiny%20mattos%2FExC%5FValentiny%5FMattos&amp;share=cgpeFO9v55MES5CDYIhykGv%2DEgUB%5FqbMRqb4v3EpBYgUE9rxfA" target="_blank" rel="noopener">Abrir a pasta do exercício</a></div><div class="txt"><b>Exercício D</b><a href="https://youtu.be/5ZyZ9waNY2g" target="_blank" rel="noopener">Ver o vídeo no YouTube</a></div><div class="txt"><b>Exercício E</b><a href="https://myipleiria-my.sharepoint.com/:f:/r/personal/2026205201_ulo_pt/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F2026205201%5Fulo%5Fpt%2FDocuments%2Fvalentiny%20mattos%2Fsom&amp;share=cgoagEOjyhMERKX8Zd3y80PuEgUBdlUBYHVK%2DzIZpnNleCo9TQ" target="_blank" rel="noopener">Abrir a pasta do exercício</a></div></section>
+   <section id="sobre"><h1>SOBRE MIM !</h1><div class="txt">Olá! O meu nome é Valentiny Mattos, tenho 19 anos e sou estudante de Som e Imagem na Escola Superior de Artes e Design. Sou apaixonada pelo universo audiovisual, pela criatividade e pelas diferentes formas de expressão artística.</div><div class="txt"><b>Ferramentas</b>Premiere, After Effects, Photoshop e InDesign</div><div class="txt"><b>Interesses</b>Cinema, música, livros, fotografia e jogos</div></section>
+   <section id="contato"><h1>CONTATO !</h1><div class="txt">Quer fazer algo juntos? Mande um e-mail para <b><a href="mailto:valentinymattos2007@gmail.com">valentinymattos2007@gmail.com</a></b></div></section>
+  </div>
+  <div class="links"><p><b>Outras redes</b></p><a href="#contato">Myspace</a><a href="#contato">Fotolog</a><a href="#contato">Last.fm</a><a href="#contato">Orkut</a></div>
+ </div>
+ <div class="bar" style="border-top:1px solid var(--line)"><span>☰ site de Valentiny Mattos</span></div>
+ <div class="player"><span id="song" aria-live="polite"></span><button class="btn" id="prev" aria-label="Música anterior">«</button><button class="btn" id="play" aria-label="Tocar ou pausar">▷</button><button class="btn" id="next" aria-label="Música seguinte">»</button><progress id="p" value="0"></progress><span>♫ <span id="t"></span></span></div>
+</div>
+</main>
+<script>
+const ids=['inicio','projetos','sobre','contato'];
+function rota(){const h=ids.includes(location.hash.slice(1))?location.hash.slice(1):'inicio';ids.forEach(i=>document.getElementById(i).classList.toggle('show',i===h));document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+addEventListener('hashchange',rota);rota();
+const hora=()=>document.getElementById('hora').textContent=new Date().toLocaleTimeString('pt-PT',{timeZone:'Europe/Lisbon',hour:'2-digit',minute:'2-digit'});hora();setInterval(hora,10000);
+const musicas=[['There She Goes','The La’s',162],['Duvet','bôa',204],['Dreams','Fleetwood Mac',258],['Falling Behind','Laufey',174],['Juna','Clairo',195],['Dreams','The Cranberries',274],['Juliet','Cavetown',279],['Sweet Boy','Malcolm Todd',180],['Linger','The Cranberries',275],['Kiss Me','Sixpence None the Richer',210]];
+const tempo=x=>Math.floor(x/60)+':'+String(x%60).padStart(2,'0');
+let n=0,s=0,on=false;const b=document.getElementById('play');
+b.onclick=()=>{on=!on;b.textContent=on?'❚❚':'▷';document.getElementById('win').classList.toggle('on',on)};
+function mostra(){const [nome,artista,d]=musicas[n],p=document.getElementById('p');document.getElementById('song').textContent=nome+' · '+artista;p.max=d;p.value=s;document.getElementById('t').textContent=tempo(s)+' / '+tempo(d)}
+function muda(k){n=(n+k+musicas.length)%musicas.length;s=0;mostra()}
+document.getElementById('prev').onclick=()=>muda(-1);document.getElementById('next').onclick=()=>muda(1);mostra();
+setInterval(()=>{if(!on)return;s++;s>=musicas[n][2]?muda(1):mostra()},1000);
+</script>
+</body>
+</html>
